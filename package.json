@@ -1,0 +1,7 @@
+{
+  "name": "MG-GPT",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx openclaw@latest gateway --bind lan --port 8080"
+  }
+}
